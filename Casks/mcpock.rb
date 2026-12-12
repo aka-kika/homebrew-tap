@@ -7,7 +7,7 @@ cask "mcpock" do
 
   url "https://github.com/aka-kika/mcpock/releases/download/v#{version}/mcpock.dmg"
   name "mcpock"
-  desc "Menu bar app that checks every MCP server your AI agents use"
+  desc "Menu bar app to check MCP servers, switch them per agent and hide unused tools"
   homepage "https://mcpock.com/"
 
   livecheck do
