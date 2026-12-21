@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "reshelf" do
-  version "1.18.0"
-  sha256 "6c760bc4ef2b17f33fd2dbffefe106acbb1ad4697c0cfdfc99cb4030a205ca2d"
+  version "1.19.0"
+  sha256 "2c6701ae51d95e546cf5f1e4f5272308d9d9fa33dea5fc08df0f3b580cb90056"
 
   url "https://github.com/aka-kika/reshelf/releases/download/v#{version}/reshelf-#{version}.dmg"
   name "reshelf"
