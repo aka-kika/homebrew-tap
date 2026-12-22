@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "personal-ops-manual" do
-  version "2.5.1"
-  sha256 "1ded1c5edfbefb0c738a709f226bbfcf415ab78a736a4acec64dd26ee2ba8cf6"
+  version "2.5.2"
+  sha256 "87359d1bc9b269b7539b3b2dd26b54d86cb658fc456dce35212e28b9aa135a92"
 
   url "https://github.com/aka-kika/personal-ops-manual/releases/download/v#{version}/Personal-Ops-Manual-#{version}.zip"
   name "Personal Ops Manual"
