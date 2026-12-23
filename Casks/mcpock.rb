@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "mcpock" do
-  version "1.20.1"
-  sha256 "cf266a4a5fcd99cd4f9efe72425dacc5c4d131f14e0b24fb6f5a33d6d5b55267"
+  version "1.21.0"
+  sha256 "e11cdc4049160964110865d5fc72d1a937d5c64d1fb1ef140689c810f095f7a3"
 
   url "https://github.com/aka-kika/mcpock/releases/download/v#{version}/mcpock.dmg"
   name "mcpock"
